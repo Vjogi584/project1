@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-tac-toe</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        background-color: aquamarine;
+        text-align: center;
+      }
+      .container {
+        height: 70vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .game {
+        height: 60vmin;
+        width: 60vmin;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1.5vmin;
+      }
+      .box {
+        height: 18vmin;
+        width: 18vmin;
+        background-color: rgb(140, 192, 238);
+        border: 1px solid black;
+        border-radius: 5px;
+        color: blue;
+        font-size: 50px;
+        border-radius: 8px;
+      }
+      #reset {
+        background-color: crimson;
+        color: antiquewhite;
+        border: 0px;
+        font-weight: 700;
+        font-size: 20px;
+        height: 40px;
+        width: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Tic-Tac-Toe</h1>
+    <div class="container">
+      <div class="game">
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+      </div>
+    </div>
+
+    <button id="reset">Reset</button>
+    <script src="tictac.js"></script>
+  </body>
+</html>
